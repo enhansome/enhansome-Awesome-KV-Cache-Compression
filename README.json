@@ -15,7 +15,7 @@
             "id": 884452470,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T16:23:23Z",
+            "last_commit": "2026-11-30T08:24:04Z",
             "open_issues": 14,
             "owner": "NVIDIA",
             "repo": "kvpress",
@@ -130,11 +130,11 @@
                 "id": 807305060,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T11:49:49Z",
-                "open_issues": 1032,
+                "last_commit": "2026-11-30T16:45:12Z",
+                "open_issues": 1024,
                 "owner": "LMCache",
                 "repo": "LMCache",
-                "stars": 12511,
+                "stars": 12528,
                 "topics": [
                   "amd",
                   "cuda",
@@ -167,7 +167,7 @@
                 "open_issues": 52,
                 "owner": "mit-han-lab",
                 "repo": "streaming-llm",
-                "stars": 7273,
+                "stars": 7271,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -333,7 +333,7 @@
                 "open_issues": 15,
                 "owner": "mit-han-lab",
                 "repo": "duo-attention",
-                "stars": 544,
+                "stars": 545,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -534,7 +534,7 @@
                 "open_issues": 8,
                 "owner": "nightdessert",
                 "repo": "Retrieval_Head",
-                "stars": 243,
+                "stars": 242,
                 "topics": [
                   "large-language-models",
                   "long-context"
@@ -582,7 +582,7 @@
                 "open_issues": 8,
                 "owner": "FasterDecoding",
                 "repo": "TEAL",
-                "stars": 173,
+                "stars": 174,
                 "topics": [
                   "llm",
                   "llm-inference",
@@ -1373,11 +1373,11 @@
                 "id": 807305060,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T11:49:49Z",
-                "open_issues": 1032,
+                "last_commit": "2026-11-30T16:45:12Z",
+                "open_issues": 1024,
                 "owner": "LMCache",
                 "repo": "LMCache",
-                "stars": 12511,
+                "stars": 12528,
                 "topics": [
                   "amd",
                   "cuda",
@@ -1568,7 +1568,7 @@
                 "open_issues": 691,
                 "owner": "microsoft",
                 "repo": "unilm",
-                "stars": 22252,
+                "stars": 22251,
                 "topics": [
                   "beit",
                   "beit-3",
@@ -1818,7 +1818,7 @@
                 "open_issues": 10,
                 "owner": "0xSero",
                 "repo": "turboquant",
-                "stars": 1828,
+                "stars": 1827,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -1868,7 +1868,7 @@
                 "open_issues": 18,
                 "owner": "SqueezeAILab",
                 "repo": "KVQuant",
-                "stars": 439,
+                "stars": 438,
                 "topics": [
                   "compression",
                   "efficient-inference",
@@ -1926,7 +1926,7 @@
                 "open_issues": 5,
                 "owner": "OpenBitSys",
                 "repo": "BitDecoding",
-                "stars": 117,
+                "stars": 118,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2076,11 +2076,11 @@
                 "id": 663368311,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T01:23:48Z",
-                "open_issues": 124,
+                "last_commit": "2026-11-30T16:45:51Z",
+                "open_issues": 125,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6886,
+                "stars": 6901,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2097,11 +2097,11 @@
                 "id": 663368311,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T01:23:48Z",
-                "open_issues": 124,
+                "last_commit": "2026-11-30T16:45:51Z",
+                "open_issues": 125,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6886,
+                "stars": 6901,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2118,11 +2118,11 @@
                 "id": 663368311,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T01:23:48Z",
-                "open_issues": 124,
+                "last_commit": "2026-11-30T16:45:51Z",
+                "open_issues": 125,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6886,
+                "stars": 6901,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2273,7 +2273,7 @@
             "open_issues": 5,
             "owner": "henryzhongsc",
             "repo": "longctx_bench",
-            "stars": 90,
+            "stars": 89,
             "topics": [
               "emnlp",
               "emnlp2024"
@@ -2328,7 +2328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:24:58.163Z",
+    "last_updated": "2026-11-30T17:10:19.068Z",
     "original_repository_info": {
       "archived": false,
       "description": "📰 Must-read papers on KV Cache Compression (constantly updating 🤗).",
