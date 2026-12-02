@@ -19,7 +19,7 @@
             "open_issues": 14,
             "owner": "NVIDIA",
             "repo": "kvpress",
-            "stars": 1266,
+            "stars": 1268,
             "topics": [
               "inference",
               "kv-cache",
@@ -81,7 +81,7 @@
             "open_issues": 3,
             "owner": "TreeAI-Lab",
             "repo": "Awesome-KV-Cache-Management",
-            "stars": 373,
+            "stars": 374,
             "topics": [
               "llm",
               "survey"
@@ -130,11 +130,11 @@
                 "id": 807305060,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T16:45:12Z",
-                "open_issues": 1024,
+                "last_commit": "2026-12-01T19:34:31Z",
+                "open_issues": 1025,
                 "owner": "LMCache",
                 "repo": "LMCache",
-                "stars": 12528,
+                "stars": 12549,
                 "topics": [
                   "amd",
                   "cuda",
@@ -167,7 +167,7 @@
                 "open_issues": 52,
                 "owner": "mit-han-lab",
                 "repo": "streaming-llm",
-                "stars": 7271,
+                "stars": 7272,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -287,7 +287,7 @@
                 "open_issues": 56,
                 "owner": "mit-han-lab",
                 "repo": "omniserve",
-                "stars": 868,
+                "stars": 869,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -558,7 +558,7 @@
                 "open_issues": 5,
                 "owner": "snu-mllab",
                 "repo": "KVzip",
-                "stars": 230,
+                "stars": 232,
                 "topics": [
                   "kv-cache-compression",
                   "large-language-models"
@@ -582,7 +582,7 @@
                 "open_issues": 8,
                 "owner": "FasterDecoding",
                 "repo": "TEAL",
-                "stars": 174,
+                "stars": 175,
                 "topics": [
                   "llm",
                   "llm-inference",
@@ -1003,7 +1003,7 @@
                 "open_issues": 0,
                 "owner": "dongwonjo",
                 "repo": "FastKV",
-                "stars": 34,
+                "stars": 33,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -1373,11 +1373,11 @@
                 "id": 807305060,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T16:45:12Z",
-                "open_issues": 1024,
+                "last_commit": "2026-12-01T19:34:31Z",
+                "open_issues": 1025,
                 "owner": "LMCache",
                 "repo": "LMCache",
-                "stars": 12528,
+                "stars": 12549,
                 "topics": [
                   "amd",
                   "cuda",
@@ -1568,7 +1568,7 @@
                 "open_issues": 691,
                 "owner": "microsoft",
                 "repo": "unilm",
-                "stars": 22251,
+                "stars": 22253,
                 "topics": [
                   "beit",
                   "beit-3",
@@ -1722,7 +1722,7 @@
                 "open_issues": 92,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-V2",
-                "stars": 5056,
+                "stars": 5055,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -1839,7 +1839,7 @@
                 "open_issues": 7,
                 "owner": "jy-yuan",
                 "repo": "KIVI",
-                "stars": 441,
+                "stars": 442,
                 "topics": [
                   "inference",
                   "large-language-models",
@@ -1868,7 +1868,7 @@
                 "open_issues": 18,
                 "owner": "SqueezeAILab",
                 "repo": "KVQuant",
-                "stars": 438,
+                "stars": 437,
                 "topics": [
                   "compression",
                   "efficient-inference",
@@ -2077,10 +2077,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-30T16:45:51Z",
-                "open_issues": 125,
+                "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6901,
+                "stars": 6921,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2098,10 +2098,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-30T16:45:51Z",
-                "open_issues": 125,
+                "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6901,
+                "stars": 6921,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2119,10 +2119,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-30T16:45:51Z",
-                "open_issues": 125,
+                "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6901,
+                "stars": 6921,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2328,7 +2328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:10:19.068Z",
+    "last_updated": "2026-12-02T00:02:17.577Z",
     "original_repository_info": {
       "archived": false,
       "description": "📰 Must-read papers on KV Cache Compression (constantly updating 🤗).",
@@ -2337,7 +2337,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-08-16T11:38:21Z",
-      "open_issues": 8,
+      "open_issues": 9,
       "owner": "October2001",
       "repo": "Awesome-KV-Cache-Compression",
       "stars": 751,
