@@ -19,7 +19,7 @@
             "open_issues": 14,
             "owner": "NVIDIA",
             "repo": "kvpress",
-            "stars": 1268,
+            "stars": 1273,
             "topics": [
               "inference",
               "kv-cache",
@@ -130,11 +130,11 @@
                 "id": 807305060,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T19:34:31Z",
-                "open_issues": 1025,
+                "last_commit": "2026-12-03T04:15:09Z",
+                "open_issues": 1029,
                 "owner": "LMCache",
                 "repo": "LMCache",
-                "stars": 12549,
+                "stars": 12561,
                 "topics": [
                   "amd",
                   "cuda",
@@ -188,7 +188,7 @@
                 "open_issues": 137,
                 "owner": "PaddlePaddle",
                 "repo": "Research",
-                "stars": 1773,
+                "stars": 1772,
                 "topics": [
                   "computer-vision",
                   "data-mining",
@@ -333,7 +333,7 @@
                 "open_issues": 15,
                 "owner": "mit-han-lab",
                 "repo": "duo-attention",
-                "stars": 545,
+                "stars": 546,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -1373,11 +1373,11 @@
                 "id": 807305060,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T19:34:31Z",
-                "open_issues": 1025,
+                "last_commit": "2026-12-03T04:15:09Z",
+                "open_issues": 1029,
                 "owner": "LMCache",
                 "repo": "LMCache",
-                "stars": 12549,
+                "stars": 12561,
                 "topics": [
                   "amd",
                   "cuda",
@@ -1568,7 +1568,7 @@
                 "open_issues": 691,
                 "owner": "microsoft",
                 "repo": "unilm",
-                "stars": 22253,
+                "stars": 22254,
                 "topics": [
                   "beit",
                   "beit-3",
@@ -1818,7 +1818,7 @@
                 "open_issues": 10,
                 "owner": "0xSero",
                 "repo": "turboquant",
-                "stars": 1827,
+                "stars": 1829,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -1839,7 +1839,7 @@
                 "open_issues": 7,
                 "owner": "jy-yuan",
                 "repo": "KIVI",
-                "stars": 442,
+                "stars": 443,
                 "topics": [
                   "inference",
                   "large-language-models",
@@ -2080,7 +2080,7 @@
                 "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6921,
+                "stars": 6932,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2101,7 +2101,7 @@
                 "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6921,
+                "stars": 6932,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2122,7 +2122,7 @@
                 "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6921,
+                "stars": 6932,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:22.301Z"
@@ -2328,7 +2328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:02:17.577Z",
+    "last_updated": "2026-12-03T05:19:23.633Z",
     "original_repository_info": {
       "archived": false,
       "description": "📰 Must-read papers on KV Cache Compression (constantly updating 🤗).",
